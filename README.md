@@ -34,4 +34,5 @@ A curated list of plugins for the [Pelican Panel](https://pelican.dev). Feel fre
 
 ## Language Packs
 
-- [Pirate Language](/pirate-language) - Turns yer site's lingo into pirate talk, matey!
+- [Pirate Language](/language/pirate-language) - Turns yer site's lingo into pirate talk, matey!
+- [Traditional Chinese](/language/language-zh_tw) - Traditional Chinese language pack (zh_TW).

@@ -1,0 +1,15 @@
+{
+    "id": "language-zh_tw",
+    "name": "Traditional Chinese",
+    "author": "BearLeonLight",
+    "version": "1.0.0",
+    "description": "Traditional Chinese language pack for Pelican Panel.",
+    "category": "language",
+    "url": "https://github.com/pelican-dev/plugins/tree/main/language/language-zh_tw",
+    "update_url": null,
+    "namespace": "pelican\\Language",
+    "class": "ZhTwLanguagePlugin",
+    "panels": null,
+    "panel_version": null,
+    "composer_packages": null
+}
